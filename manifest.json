@@ -1,0 +1,28 @@
+{
+  "id": "/pixel-anim/",
+  "name": "PIXEL·ANIM",
+  "short_name": "PIXEL·ANIM",
+  "description": "Atelier d'animation et de productionpixel art autonome : outils pixel-perfect, texte bitmap, pelure d'oignon, timeline et export GIF89a / WebM / PNG natif.",
+  "start_url": "https://thet3moon.github.io/pixel-anim/",
+  "scope": "https://thet3moon.github.io/pixel-anim/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0e0e11",
+  "theme_color": "#0e0e11",
+  "lang": "fr",
+  "categories": ["graphics", "productivity", "utilities"],
+  "icons": [
+    {
+      "src": "https://thet3moon.github.io/pixel-anim/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://thet3moon.github.io/pixel-anim/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
