@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "PIXEL·ANIM — animation pixel art",
+  "short_name": "PIXEL·ANIM",
+  "description": "Atelier de dessin et d'animation pixel art : timeline, pelure d'oignon, palettes, texte bitmap, export GIF / vidéo / PNG pixel-perfect. Fonctionne hors ligne.",
+  "lang": "fr",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#0e0e11",
+  "theme_color": "#0e0e11",
+  "categories": ["graphics", "design", "productivity"],
+  "launch_handler": { "client_mode": "focus-existing" },
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "screenshots": [
+    { "src": "screenshots/narrow.png", "sizes": "780x1688", "type": "image/png", "form_factor": "narrow", "label": "Dessin et timeline sur téléphone" },
+    { "src": "screenshots/wide.png", "sizes": "1280x800", "type": "image/png", "form_factor": "wide", "label": "Atelier complet sur grand écran" }
+  ]
+}
